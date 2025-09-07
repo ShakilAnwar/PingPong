@@ -1,0 +1,31 @@
+version 3
+run General-0-20221108-06:00:13-15712
+attr configname General
+attr datetime 20221108-06:00:13
+attr datetimef 20221108-060013
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars $0=1
+attr iterationvarsd 1
+attr iterationvarsf 1-
+attr measurement $0=1
+attr network AliceBob
+attr processid 15712
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 1
+config network AliceBob
+config AliceBob.Bob.ballDropRate 0.4
+config AliceBob.Bob.startBall true
+config seed-set 1
+
+par AliceBob.Alice typename "\"pingpongnajmol.Player\""
+par AliceBob.Alice ballDropRate 0.3
+par AliceBob.Alice startBall false
+par AliceBob.Bob typename "\"pingpongnajmol.Player\""
+par AliceBob.Bob ballDropRate 0.4
+par AliceBob.Bob startBall true
+par AliceBob typename "\"pingpongnajmol.simulations.AliceBob\""
+
